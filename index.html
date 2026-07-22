@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRA Deadline & Document Checklist Tool | Your Firm Name</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">YF</span>
+        <span class="brand-name">Your Firm Name</span>
+      </div>
+      <p class="brand-tagline">Bookkeeping · Tax · Accounting · Payroll · Business Consulting — Alberta</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="intro">
+      <h1>Find Your Upcoming CRA Deadlines</h1>
+      <p>
+        Select everything that applies to you or your business, and we'll show you the next
+        filing and payment deadlines — plus exactly what documents to have ready.
+      </p>
+    </section>
+
+    <section class="tool-card">
+      <form id="deadline-form">
+
+        <div class="checklist-grid">
+
+          <div class="option-card">
+            <label class="option-header">
+              <input type="checkbox" id="cat-personal" name="category" value="personal" />
+              <span>Personal (T1)</span>
+            </label>
+            <p class="option-hint">Individual income tax filing</p>
+          </div>
+
+          <div class="option-card">
+            <label class="option-header">
+              <input type="checkbox" id="cat-corporate" name="category" value="corporate" />
+              <span>Corporate (T2)</span>
+            </label>
+            <p class="option-hint">Corporate income tax filing</p>
+            <div class="sub-input hidden" id="corporate-options">
+              <label for="fye-month">Fiscal year-end month</label>
+              <select id="fye-month">
+                <option value="0">January</option>
+                <option value="1">February</option>
+                <option value="2">March</option>
+                <option value="3">April</option>
+                <option value="4">May</option>
+                <option value="5">June</option>
+                <option value="6">July</option>
+                <option value="7">August</option>
+                <option value="8">September</option>
+                <option value="9">October</option>
+                <option value="10">November</option>
+                <option value="11" selected>December</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="option-card">
+            <label class="option-header">
+              <input type="checkbox" id="cat-gst" name="category" value="gst" />
+              <span>GST/HST</span>
+            </label>
+            <p class="option-hint">GST/HST return filing</p>
+            <div class="sub-input hidden" id="gst-options">
+              <label for="gst-frequency">Filing frequency</label>
+              <select id="gst-frequency">
+                <option value="monthly">Monthly</option>
+                <option value="quarterly" selected>Quarterly</option>
+                <option value="annual">Annual</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="option-card">
+            <label class="option-header">
+              <input type="checkbox" id="cat-payroll" name="category" value="payroll" />
+              <span>Payroll</span>
+            </label>
+            <p class="option-hint">CRA payroll remittances</p>
+            <div class="sub-input hidden" id="payroll-options">
+              <label for="remitter-type">Remitter type</label>
+              <select id="remitter-type">
+                <option value="regular" selected>Regular (monthly)</option>
+                <option value="quarterly">Quarterly (small employer)</option>
+              </select>
+            </div>
+          </div>
+
+        </div>
+
+        <button type="submit" class="btn-primary">Show My Deadlines</button>
+        <p id="select-warning" class="warning hidden">Please select at least one category above.</p>
+      </form>
+    </section>
+
+    <section id="results" class="results hidden">
+
+      <div class="results-header">
+        <h2>Your Upcoming Deadlines</h2>
+        <button id="print-btn" class="btn-secondary">Print / Save as PDF</button>
+      </div>
+
+      <div id="timeline" class="timeline"></div>
+
+      <h2 class="checklist-title">Documents to Have Ready</h2>
+      <div id="checklist" class="checklist"></div>
+
+      <p class="disclaimer">
+        These dates are general guidance based on standard CRA rules and may not reflect your
+        specific filing situation, fiscal year-end, or remitter status. Contact us to confirm
+        exact deadlines for your business.
+      </p>
+
+      <div class="cta">
+        <p>Want help staying ahead of every deadline?</p>
+        <a href="#contact" class="btn-primary">Talk to Our Team</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <p>Your Firm Name — Bookkeeping, Tax, Accounting, Payroll & Business Consulting in Alberta</p>
+      <p>Replace this footer with your real contact details, address, and phone number.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
